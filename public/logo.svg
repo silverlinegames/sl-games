@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="slg-silver" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="48%" stop-color="#CBD5E1" />
+      <stop offset="100%" stop-color="#64748B" />
+    </linearGradient>
+    <linearGradient id="slg-edge" x1="12" y1="52" x2="52" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0A0D14" stroke="#1E293B" stroke-width="2" />
+  <!-- Geometric silver ribbon forming an angular S-blade + play prism -->
+  <path
+    d="M45 14H24L13 28H35L49 14H45Z"
+    fill="url(#slg-silver)"
+  />
+  <path
+    d="M19 50H40L51 36H29L15 50H19Z"
+    fill="url(#slg-silver)"
+    fill-opacity="0.86"
+  />
+  <!-- Signature diagonal silverline beam -->
+  <path
+    d="M12 41L52 23"
+    stroke="url(#slg-edge)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+  />
+  <circle cx="51" cy="23" r="2.8" fill="#FFFFFF" />
+</svg>
